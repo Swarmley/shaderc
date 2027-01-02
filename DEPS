@@ -10,7 +10,7 @@ vars = {
   'glslang_revision': '4f965dc84c1bbcfe95f2f3c2bba42b3a2c39f2e8',
   'googletest_revision': '4d92401b26ef192855e3604714c9b03a243c8526',
   're2_revision': 'f8d59480c652c6ced3de7de5a54f43769c6feb1a',
-  'spirv_headers_revision': '124a9665e464ef98b8b718d572d5f329311061eb',
+  'spirv_headers_revision': 'ce4f29cd5a7b810166292fcf2bb0f7fb9918c60e',
   'spirv_tools_revision': '8e3da01b45806fbacbb9e6fce9c5f9ae49f60e42',
 }
 
